@@ -1,0 +1,232 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fffdf9;
+  color: #333;
+  line-height: 1.7;
+}
+
+/* Navigation Bar */
+header {
+  background-color: #f5f2eb;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 1rem 0;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #3d5b4f;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #b89c68;
+  border-bottom: 2px solid #b89c68;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.8)),
+    url('/background.jpg') center/cover no-repeat;
+  border-bottom: 1px solid #e2ddd5;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: #2e483e;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.hero p {
+  max-width: 850px;
+  margin: 0 auto;
+  color: #555;
+  font-size: 1.05rem;
+  line-height: 1.9;
+}
+
+/* Products Section */
+#products {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #faf8f3;
+}
+
+#products h2 {
+  font-size: 2rem;
+  color: #2e483e;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.product-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.product {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  width: 260px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product img {
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.product h3 {
+  color: #3d5b4f;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.product p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* About Section */
+#about {
+  padding: 70px 20px;
+  text-align: center;
+  background-color: #f5f2eb;
+}
+
+#about h2 {
+  font-size: 2rem;
+  color: #2e483e;
+  margin-bottom: 20px;
+}
+
+#about p {
+  max-width: 950px;
+  margin: 0 auto;
+  color: #555;
+  line-height: 1.9;
+  font-size: 1.05rem;
+  text-align: justify;
+}
+
+/* Contact Section */
+#contact {
+  padding: 70px 20px;
+  text-align: center;
+  background-color: #faf8f3;
+}
+
+#contact h2 {
+  font-size: 2rem;
+  color: #2e483e;
+  margin-bottom: 30px;
+}
+
+form {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #3d5b4f;
+  font-weight: 600;
+  text-align: left;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input:focus, textarea:focus {
+  border-color: #b89c68;
+}
+
+button {
+  background-color: #3d5b4f;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 1rem;
+}
+
+button:hover {
+  background-color: #b89c68;
+}
+
+/* Footer */
+footer {
+  background-color: #2e483e;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+  }
+
+  .product-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+
+
